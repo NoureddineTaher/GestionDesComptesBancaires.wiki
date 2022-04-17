@@ -1,3 +1,3 @@
 Welcome to the GestionDesComptesBancaires wiki!
-## 
-Consulter un compte, effectuer des opérations 💯
+
+## Consulter un compte, effectuer des opérations 💯
